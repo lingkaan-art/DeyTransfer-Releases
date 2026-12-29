@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">DeyTransfer</title><desc id="desc">File transfers directly between Windows and Android devices.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181a20"/><stop offset="1" stop-color="#0b0c10"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffdda0"/><stop offset="1" stop-color="#d5a74e"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1200" height="500" rx="26" fill="url(#bg)"/><rect width="1200" height="500" rx="26" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="498" rx="25" fill="none" stroke="#b48b45" stroke-opacity=".5" stroke-width="2"/>
+<path d="M0 448H1200" stroke="#fff" stroke-opacity=".09"/><circle cx="1020" cy="210" r="205" fill="#d5a74e" opacity=".045"/><circle cx="1020" cy="210" r="164" fill="none" stroke="#ffd681" stroke-opacity=".13"/><circle cx="1020" cy="210" r="120" fill="none" stroke="#ffd681" stroke-opacity=".1"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="64" y="86" fill="#f1c96e" font-size="17" font-weight="700" letter-spacing="3">DIRECT FILE TRANSFER</text>
+<text x="60" y="180" fill="#f5f6f7" font-size="77" font-weight="700" letter-spacing="-4">Dey<tspan fill="url(#gold)">Transfer</tspan></text>
+<text x="64" y="237" fill="#e1e3e7" font-size="28" font-weight="600">Your files. Your devices.</text><text x="64" y="275" fill="#a9adb9" font-size="24">A simpler way to send and receive.</text>
+<rect x="64" y="324" width="139" height="43" rx="21" fill="#292820" stroke="#a9813e"/><text x="133.5" y="351" font-size="16" font-weight="700" fill="#ffda91" text-anchor="middle">WINDOWS</text>
+<rect x="216" y="324" width="139" height="43" rx="21" fill="#292820" stroke="#a9813e"/><text x="285.5" y="351" font-size="16" font-weight="700" fill="#ffda91" text-anchor="middle">ANDROID</text>
+<rect x="368" y="324" width="154" height="43" rx="21" fill="#1e222b" stroke="#626773"/><text x="445" y="351" font-size="16" font-weight="700" fill="#d4d7df" text-anchor="middle">PEER TO PEER</text>
+<text x="64" y="479" font-size="15" font-weight="600" letter-spacing="1.25" fill="#afb2ba">PRIVATE BY DESIGN</text><text x="1136" y="479" font-size="15" fill="#f1c96e" text-anchor="end" font-weight="700">FREE DOWNLOADS</text>
+</g>
+<g stroke-linejoin="round"><rect x="659" y="128" width="270" height="184" rx="16" fill="#111319" stroke="#65707c" stroke-width="3"/><rect x="670" y="139" width="248" height="162" rx="9" fill="#22252c"/><path d="M768 312h51l9 23h-69z" fill="#7e838e"/><path d="M735 338h117" stroke="#7e838e" stroke-width="7" stroke-linecap="round"/>
+<rect x="976" y="115" width="111" height="218" rx="20" fill="#111319" stroke="#707887" stroke-width="3"/><rect x="984" y="124" width="95" height="200" rx="13" fill="#20232a"/><path d="M1017 132h30" stroke="#707887" stroke-width="5" stroke-linecap="round"/>
+<rect x="730" y="184" width="65" height="76" rx="8" fill="#3c372a" stroke="#ebbf65" stroke-width="2"/><path d="M769 185v22h25" fill="none" stroke="#ebbf65" stroke-width="2"/><path d="M743 221h38m-38 13h26" stroke="#ebbf65" stroke-width="4" stroke-linecap="round"/>
+<rect x="1008" y="186" width="46" height="55" rx="6" fill="#3c372a" stroke="#ebbf65" stroke-width="2"/><path d="M1035 187v16h18m-35 16h26m-26 8h19" fill="none" stroke="#ebbf65" stroke-width="2" stroke-linecap="round"/>
+<path d="M811 213h157l-15-15m15 15-15 15M968 252H811l15-15m-15 15 15 15" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+<path d="M1044 358a13 13 0 0 1 13 13v12h-26v-12a13 13 0 0 1 13-13z" fill="none" stroke="#ffd681" stroke-width="3"/><rect x="1027" y="376" width="34" height="27" rx="5" fill="#ffd681"/><circle cx="1044" cy="386" r="3" fill="#20232a"/><path d="M1044 388v7" stroke="#20232a" stroke-width="3"/>
+</g></svg>
