@@ -22,7 +22,12 @@ DeyTransfer is a free file transfer app for Windows and Android. It is designed 
 | Android ARM64 | [Android APK – releases](https://github.com/lingkaan-art/DeyTransfer-Releases/releases) |
 | Android Universal | [All release files and checksums](https://github.com/lingkaan-art/DeyTransfer-Releases/releases) |
 
-Use the official release page for the current version, supported packages, release notes and SHA-256 checksums. Existing installations can check for updates in the app. Android may require system approval for APK installation. The Windows setup is currently not Authenticode-signed; use the published checksums to verify the download.
+### Changing from an older version
+
+- **Windows:** Use the [Windows 0.1.30 setup and checksum](https://github.com/lingkaan-art/DeyTransfer-Releases/releases/tag/v0.1.30). Verified 0.1.26 and 0.1.27 installations can check in the app. For 0.1.24, open the new setup manually. The installer has no Authenticode signature. Stop if Windows shows a security warning.
+- **Windows 0.1.20 or an unknown installation:** The earlier Defender detection remains unresolved. Do not start the old app or uninstaller, restore quarantined files, or delete installation markers. Check Windows Security → Protection history. Use the new setup only on a verified clean system. It blocks 0.1.20 traces. There is no automatic migration from that version. For other recognized remnants, read the manual setup warning before consenting. Resetting requires pairing again.
+- **Android:** [Android 0.1.26 and checksums](https://github.com/lingkaan-art/DeyTransfer-Releases/releases/tag/v0.1.26) remain available. On older versions, choose the matching APK and confirm the upgrade in Android. Stop on a security warning. Do not uninstall just to update.
+- **Archive:** The old Windows and combined update channels (`Windows.jws` and `Update.jws` on main) are being retired. Older apps may report an unavailable update source. Windows files through 0.1.20 are withdrawn from support. Historical release notes and mixed `Update.jws` attachments may still name retired files. They are historical records only. Use the current downloads above. The separate `Windows-ab27.jws` and `Android.jws` channels remain active.
 
 ## Features
 
@@ -69,6 +74,13 @@ This public repository contains release files, update information and product do
 - Unter Windows Dateien per Drag-and-drop auswählen
 - Downloads und Updates über die App verwalten
 
-[**Aktuelle Version und Prüfsummen herunterladen →**](https://github.com/lingkaan-art/DeyTransfer-Releases/releases)
+### Wechsel von einer älteren Version
+
+- **Windows:** [Setup 0.1.30 und Prüfsumme](https://github.com/lingkaan-art/DeyTransfer-Releases/releases/tag/v0.1.30). Bei bestätigten Installationen von 0.1.26 und 0.1.27 funktioniert die Updateprüfung in der App. Für 0.1.24 das neue Setup manuell öffnen. Das Setup ist nicht Authenticode-signiert. Bei einer Sicherheitswarnung abbrechen.
+- **Windows 0.1.20 oder unklarer Zustand:** Der frühere Defender-Fund ist ungeklärt. Alte App und alte Deinstallation geschlossen lassen. Keine Dateien aus der Quarantäne wiederherstellen und keine Installationsmerkmale löschen. In Windows-Sicherheit den Schutzverlauf prüfen. Das neue Setup nur auf einem überprüften, sauberen System verwenden. Es sperrt Spuren von 0.1.20. Von dort gibt es keine automatische Migration. Bei anderen eindeutig erkannten Resten die Warnung im manuell geöffneten Setup lesen. Nach einem Zurücksetzen ist eine neue Kopplung nötig.
+- **Android:** [Android 0.1.26 und Prüfsummen](https://github.com/lingkaan-art/DeyTransfer-Releases/releases/tag/v0.1.26) bleiben verfügbar. Bei älteren Versionen die passende APK wählen und das Update in Android bestätigen. Bei Warnung abbrechen. Für ein Update ist keine vorherige Deinstallation vorgesehen.
+- **Archiv:** Die bisherigen Kanäle `Windows.jws` und `Update.jws` auf main werden eingestellt. Alte Apps können eine nicht erreichbare Updatequelle melden. Für Windows-Dateien bis einschließlich 0.1.20 endet die Unterstützung. Alte Hinweise und gemischte `Update.jws`-Anhänge können zurückgezogene Dateien nennen. Sie dienen nur als historischer Beleg. Für Installationen die aktuellen Links oben verwenden. `Windows-ab27.jws` und `Android.jws` bleiben aktiv.
+
+[**Alle Veröffentlichungen →**](https://github.com/lingkaan-art/DeyTransfer-Releases/releases)
 
 <p align="center">DeyTransfer · Windows &amp; Android</p>
